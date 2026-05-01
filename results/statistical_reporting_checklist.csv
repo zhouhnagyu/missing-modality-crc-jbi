@@ -1,0 +1,13 @@
+﻿item,status
+Primary TCGA OS C-index has bootstrap CI,complete
+CPTAC OS external inference has bootstrap CI,complete
+SurGen external WSI-only result is included,complete
+Complete ablation paired tests are included,complete
+Clinical incremental paired tests are included,complete
+Training-time missingness paired tests are included,complete
+Continuous missingness paired tests are included,complete
+CPTAC matched modality bootstrap deltas are included,complete
+CPTAC exploratory endpoint bootstrap CIs are included,complete
+CPTAC CTransPath-vs-original paired endpoint deltas are included,complete
+FDR/BH column is present for multiple-comparison families,complete
+

@@ -1,0 +1,5 @@
+﻿cohort,setting,n_samples,n_events,os_c_index,os_c_index_ci95,auc_1yr,auc_1yr_ci95,auc_3yr,auc_3yr_ci95,auc_5yr,auc_5yr_ci95,note
+TCGA-COAD/READ,"5-fold CV, Path + RNA + clinical",625,130,0.705,0.651-0.756,0.736,0.662-0.802,0.712,0.654-0.768,0.710,0.656-0.761,Primary internal validation
+CPTAC-COAD,"External, Path + RNA + clinical",104,6,0.631,0.365-0.856,0.631,0.365-0.856,0.631,0.365-0.856,0.631,0.365-0.856,External inference only; low event count
+SurGen,"External, WSI-only 5-year survival",119,NA,NA,NA,NA,NA,NA,NA,NA,NA,5y-survival AUROC 0.448 (0.336-0.553); partial recovered embedding archive
+

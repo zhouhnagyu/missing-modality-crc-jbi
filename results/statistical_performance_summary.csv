@@ -1,0 +1,52 @@
+﻿section,analysis,cohort,endpoint,metric,estimate,ci95,n,events_or_positive,statistical_method,note
+Main performance,"5-fold CV, Path + RNA + clinical",TCGA-COAD/READ,OS,C-index,0.705,0.651-0.756,625,130.0,Bootstrap 95% CI,Primary internal validation
+Main performance,"5-fold CV, Path + RNA + clinical",TCGA-COAD/READ,OS,AUC 1YR,0.736,0.662-0.802,625,130.0,Bootstrap 95% CI,Primary internal validation
+Main performance,"5-fold CV, Path + RNA + clinical",TCGA-COAD/READ,OS,AUC 3YR,0.712,0.654-0.768,625,130.0,Bootstrap 95% CI,Primary internal validation
+Main performance,"5-fold CV, Path + RNA + clinical",TCGA-COAD/READ,OS,AUC 5YR,0.71,0.656-0.761,625,130.0,Bootstrap 95% CI,Primary internal validation
+Main performance,"External, Path + RNA + clinical",CPTAC-COAD,OS,C-index,0.631,0.365-0.856,104,6.0,Bootstrap 95% CI,External inference only; low event count
+Main performance,"External, Path + RNA + clinical",CPTAC-COAD,OS,AUC 1YR,0.631,0.365-0.856,104,6.0,Bootstrap 95% CI,External inference only; low event count
+Main performance,"External, Path + RNA + clinical",CPTAC-COAD,OS,AUC 3YR,0.631,0.365-0.856,104,6.0,Bootstrap 95% CI,External inference only; low event count
+Main performance,"External, Path + RNA + clinical",CPTAC-COAD,OS,AUC 5YR,0.631,0.365-0.856,104,6.0,Bootstrap 95% CI,External inference only; low event count
+Main performance,"External, WSI-only 5-year survival",SurGen,OS,C-index,,,119,,Bootstrap 95% CI,5y-survival AUROC 0.448 (0.336-0.553); partial recovered embedding archive
+Main performance,"External, WSI-only 5-year survival",SurGen,OS,AUC 1YR,,,119,,Bootstrap 95% CI,5y-survival AUROC 0.448 (0.336-0.553); partial recovered embedding archive
+Main performance,"External, WSI-only 5-year survival",SurGen,OS,AUC 3YR,,,119,,Bootstrap 95% CI,5y-survival AUROC 0.448 (0.336-0.553); partial recovered embedding archive
+Main performance,"External, WSI-only 5-year survival",SurGen,OS,AUC 5YR,,,119,,Bootstrap 95% CI,5y-survival AUROC 0.448 (0.336-0.553); partial recovered embedding archive
+CPTAC exploratory endpoints,CTransPath WSI features | path_prot_clin | risk_score,CPTAC-COAD,new_tumor_event_binary,AUROC,0.802,0.702-0.884,87,7,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,CTransPath WSI features | path_prot_clin | risk_score,CPTAC-COAD,tumor_present_event,AUROC,0.782,0.628-0.909,90,15,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,CTransPath WSI features | path_prot_clin | risk_score,CPTAC-COAD,disease_activity_event,AUROC,0.780,0.627-0.911,91,15,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,Original WSI features | path_prot_clin | risk_score,CPTAC-COAD,tumor_present_event,AUROC,0.750,0.616-0.868,90,15,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,Original WSI features | path_prot_clin | risk_score,CPTAC-COAD,disease_activity_event,AUROC,0.742,0.606-0.861,91,15,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,Original WSI features | path_rna_clin | risk_score,CPTAC-COAD,new_tumor_event_binary,AUROC,0.685,0.418-0.901,95,7,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,CTransPath WSI features | path_rna_clin | risk_score,CPTAC-COAD,new_tumor_event_binary,AUROC,0.675,0.456-0.867,95,7,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,Original WSI features | path_rna_clin | risk_score,CPTAC-COAD,disease_activity_event,AUROC,0.660,0.512-0.795,100,14,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,Original WSI features | path_rna_clin | risk_score,CPTAC-COAD,tumor_present_event,AUROC,0.657,0.516-0.785,99,14,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,CTransPath WSI features | path_rna_clin | risk_score,CPTAC-COAD,disease_activity_event,AUROC,0.630,0.470-0.777,100,14,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,CTransPath WSI features | path_rna_clin | risk_score,CPTAC-COAD,tumor_present_event,AUROC,0.626,0.470-0.773,99,14,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+CPTAC exploratory endpoints,Original WSI features | path_rna_prot_clin | risk_score,CPTAC-COAD,new_tumor_event_binary,AUROC,0.618,0.346-0.847,86,7,Bootstrap 95% CI,"Exploratory endpoint; inference-only, no CPTAC fitting"
+Pathology foundation comparison,Original WSI features | full,TCGA-COAD/READ,OS,C-index,0.7083502773156433,,,,Mean +/- SD across folds or external point estimate,0.708 +/- 0.062
+Pathology foundation comparison,CTransPath WSI features | full,TCGA-COAD/READ,OS,C-index,0.6922958675236975,,,,Mean +/- SD across folds or external point estimate,0.692 +/- 0.062
+Pathology foundation comparison,Original WSI features | no_path,TCGA-COAD/READ,OS,C-index,0.703385232187343,,,,Mean +/- SD across folds or external point estimate,0.703 +/- 0.060
+Pathology foundation comparison,CTransPath WSI features | no_path,TCGA-COAD/READ,OS,C-index,0.6820704767584864,,,,Mean +/- SD across folds or external point estimate,0.682 +/- 0.054
+Pathology foundation comparison,Original WSI features | no_rna,TCGA-COAD/READ,OS,C-index,0.6639375991163982,,,,Mean +/- SD across folds or external point estimate,0.664 +/- 0.055
+Pathology foundation comparison,CTransPath WSI features | no_rna,TCGA-COAD/READ,OS,C-index,0.6768919216357587,,,,Mean +/- SD across folds or external point estimate,0.677 +/- 0.049
+Pathology foundation comparison,Original WSI features | path_clin,TCGA-COAD/READ,OS,C-index,0.6639375991163982,,,,Mean +/- SD across folds or external point estimate,0.664 +/- 0.055
+Pathology foundation comparison,CTransPath WSI features | path_clin,TCGA-COAD/READ,OS,C-index,0.6768919216357587,,,,Mean +/- SD across folds or external point estimate,0.677 +/- 0.049
+Pathology foundation comparison,Original WSI features | path_only,TCGA-COAD/READ,OS,C-index,0.5395867775376998,,,,Mean +/- SD across folds or external point estimate,0.540 +/- 0.067
+Pathology foundation comparison,CTransPath WSI features | path_only,TCGA-COAD/READ,OS,C-index,0.5694995065197954,,,,Mean +/- SD across folds or external point estimate,0.569 +/- 0.078
+Pathology foundation comparison,Original WSI features | rna_clin,TCGA-COAD/READ,OS,C-index,0.703385232187343,,,,Mean +/- SD across folds or external point estimate,0.703 +/- 0.060
+Pathology foundation comparison,CTransPath WSI features | rna_clin,TCGA-COAD/READ,OS,C-index,0.6820704767584864,,,,Mean +/- SD across folds or external point estimate,0.682 +/- 0.054
+Pathology foundation comparison,Original WSI features | random_30,TCGA-COAD/READ,OS,C-index,0.6839526491140271,,,,Mean +/- SD across folds or external point estimate,0.684 +/- 0.087
+Pathology foundation comparison,CTransPath WSI features | random_30,TCGA-COAD/READ,OS,C-index,0.6659297670709426,,,,Mean +/- SD across folds or external point estimate,0.666 +/- 0.075
+Pathology foundation comparison,Original WSI features | random_50,TCGA-COAD/READ,OS,C-index,0.6635160044425984,,,,Mean +/- SD across folds or external point estimate,0.664 +/- 0.065
+Pathology foundation comparison,CTransPath WSI features | random_50,TCGA-COAD/READ,OS,C-index,0.6673469430616551,,,,Mean +/- SD across folds or external point estimate,0.667 +/- 0.047
+Pathology foundation comparison,Original WSI features | random_70,TCGA-COAD/READ,OS,C-index,0.6445534105538677,,,,Mean +/- SD across folds or external point estimate,0.645 +/- 0.100
+Pathology foundation comparison,CTransPath WSI features | random_70,TCGA-COAD/READ,OS,C-index,0.664126139502369,,,,Mean +/- SD across folds or external point estimate,0.664 +/- 0.062
+Pathology foundation comparison,Original WSI features | path_rna_clinical,CPTAC-COAD,OS,C-index,0.631,,,,Mean +/- SD across folds or external point estimate,0.631
+Pathology foundation comparison,Original WSI features | path_rna_proteomics_clinical,CPTAC-COAD,OS,C-index,0.585,,,,Mean +/- SD across folds or external point estimate,0.585
+Pathology foundation comparison,Original WSI features | path_proteomics_clinical,CPTAC-COAD,OS,C-index,0.622,,,,Mean +/- SD across folds or external point estimate,0.622
+Pathology foundation comparison,Original WSI features | path_only,CPTAC-COAD,OS,C-index,0.364,,,,Mean +/- SD across folds or external point estimate,0.364
+Pathology foundation comparison,CTransPath WSI features | path_rna_clin,CPTAC-COAD,OS,C-index,0.6972789115646258,,,,Mean +/- SD across folds or external point estimate,0.697
+Pathology foundation comparison,CTransPath WSI features | path_rna_prot_clin,CPTAC-COAD,OS,C-index,0.6287878787878788,,,,Mean +/- SD across folds or external point estimate,0.629
+Pathology foundation comparison,CTransPath WSI features | path_prot_clin,CPTAC-COAD,OS,C-index,0.6928838951310862,,,,Mean +/- SD across folds or external point estimate,0.693
+Pathology foundation comparison,CTransPath WSI features | path_only,CPTAC-COAD,OS,C-index,0.6421568627450981,,,,Mean +/- SD across folds or external point estimate,0.642
+

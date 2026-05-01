@@ -1,0 +1,19 @@
+﻿{
+  "cohort": "tcga",
+  "c_index": 0.7083502773156433,
+  "c_index_std": 0.062394451319856485,
+  "c_index_ci95_low": 0.6605871717262529,
+  "c_index_ci95_high": 0.7578200884071971,
+  "kras_auroc": 0.7060586551762931,
+  "kras_auroc_std": 0.10736749784745918,
+  "kras_auroc_ci95_low": 0.6108462125703292,
+  "kras_auroc_ci95_high": 0.7798493850855163,
+  "braf_auroc": 0.8354376365216268,
+  "braf_auroc_std": 0.09467908445349993,
+  "braf_auroc_ci95_low": 0.7629379783791548,
+  "braf_auroc_ci95_high": 0.908284796868787,
+  "nras_auroc": 0.5885821680263028,
+  "nras_auroc_std": 0.08152274896356877,
+  "nras_auroc_ci95_low": 0.5261577107907384,
+  "nras_auroc_ci95_high": 0.6549372395345416
+}

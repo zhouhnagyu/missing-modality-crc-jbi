@@ -1,0 +1,3 @@
+﻿c_index,auc_1yr,auc_3yr,auc_5yr,survival_5y_accuracy,survival_5y_auroc,survival_5y_auprc,survival_5y_f1_macro,kras_accuracy,kras_auroc,kras_auprc,kras_f1_macro,braf_accuracy,braf_auroc,braf_auprc,braf_f1_macro,nras_accuracy,nras_auroc,nras_auprc,nras_f1_macro,n_samples,n_events,direction,source_project,target_project,scenario
+0.6197404228595352,0.6232352941176471,0.6199692176703671,0.6282957725732804,,,,,0.5761124121779859,0.6585815029421013,0.5287310739446753,0.3655274888558692,0.8548009367681498,0.842907644719399,0.47999652201520987,0.46085858585858586,0.9508196721311475,0.5007623739150833,0.059770306008769036,0.48739495798319327,458,102,read_to_coad,TCGA-READ,TCGA-COAD,full
+

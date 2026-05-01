@@ -1,0 +1,5 @@
+﻿Copyright (c) 2026 Hangyu Zhou, Xiongwu Li, Yujia Yang, and Yaying Yang.
+
+This code package is provided for peer review and research reproducibility of the associated manuscript. No open-source license has been applied yet. Reuse, redistribution, or derivative use requires permission from the corresponding author unless a formal license is added in a later public release.
+
+

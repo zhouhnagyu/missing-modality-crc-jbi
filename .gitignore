@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Logs and trackers
+logs/
+wandb/
+*.log
+
+# Data and model artifacts
+data/
+raw/
+processed/
+checkpoints/
+outputs/
+manuscript/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.svs
+*.ndpi
+*.tif
+*.tiff
+*.mrxs
+
+# Local path overrides
+configs/local_data_paths.yaml
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

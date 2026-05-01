@@ -1,0 +1,14 @@
+﻿feature_source,scenario,endpoint,score,n,n_positive,n_negative,auroc_fmt,auprc_fmt
+CTransPath WSI features,path_prot_clin,new_tumor_event_binary,risk_score,87,7,80,0.802 (0.702-0.884),0.189 (0.087-0.367)
+CTransPath WSI features,path_prot_clin,tumor_present_event,risk_score,90,15,75,0.782 (0.628-0.909),0.517 (0.284-0.748)
+CTransPath WSI features,path_prot_clin,disease_activity_event,risk_score,91,15,76,0.780 (0.627-0.911),0.513 (0.269-0.740)
+Original WSI features,path_prot_clin,tumor_present_event,risk_score,90,15,75,0.750 (0.616-0.868),0.385 (0.194-0.662)
+Original WSI features,path_prot_clin,disease_activity_event,risk_score,91,15,76,0.742 (0.606-0.861),0.365 (0.198-0.630)
+Original WSI features,path_rna_clin,new_tumor_event_binary,risk_score,95,7,88,0.685 (0.418-0.901),0.161 (0.058-0.406)
+CTransPath WSI features,path_rna_clin,new_tumor_event_binary,risk_score,95,7,88,0.675 (0.456-0.867),0.150 (0.055-0.410)
+Original WSI features,path_rna_clin,disease_activity_event,risk_score,100,14,86,0.660 (0.512-0.795),0.209 (0.117-0.375)
+Original WSI features,path_rna_clin,tumor_present_event,risk_score,99,14,85,0.657 (0.516-0.785),0.209 (0.117-0.385)
+CTransPath WSI features,path_rna_clin,disease_activity_event,risk_score,100,14,86,0.630 (0.470-0.777),0.208 (0.112-0.404)
+CTransPath WSI features,path_rna_clin,tumor_present_event,risk_score,99,14,85,0.626 (0.470-0.773),0.208 (0.109-0.400)
+Original WSI features,path_rna_prot_clin,new_tumor_event_binary,risk_score,86,7,79,0.618 (0.346-0.847),0.135 (0.053-0.326)
+

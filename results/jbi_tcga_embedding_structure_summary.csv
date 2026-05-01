@@ -1,0 +1,7 @@
+﻿analysis,metric,value,n,note,std,positive
+embedding_axis_risk_correlation,max_abs_spearman_r,0.30661715409191453,625,Maximum absolute Spearman correlation between 2D embedding axes and model risk.,,
+linear_probe_os_event,5fold_auroc,0.5778554778554779,625,Linear probe from frozen fused embeddings; exploratory representation diagnostic.,0.04247697028695907,130.0
+linear_probe_kras,5fold_auroc,0.6841854838950505,579,Linear probe from frozen fused embeddings; exploratory representation diagnostic.,0.03423973341605195,242.0
+linear_probe_braf,5fold_auroc,0.797173566962259,579,Linear probe from frozen fused embeddings; exploratory representation diagnostic.,0.025552670148057274,67.0
+linear_probe_nras,5fold_auroc,0.5469242997912722,579,Linear probe from frozen fused embeddings; exploratory representation diagnostic.,0.13903820381061086,36.0
+

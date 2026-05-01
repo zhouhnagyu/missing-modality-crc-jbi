@@ -1,0 +1,13 @@
+[project]
+name = "mmrf-crc"
+version = "0.1.0"
+description = "Missing-Modality Robust Fusion for Colorectal Cancer Prognosis"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[tool.setuptools.packages.find]
+include = ["models*", "datasets*", "trainers*", "evaluation*", "interpretability*", "utils*"]

@@ -1,0 +1,11 @@
+﻿component,parameters,trainable_parameters,parameters_million
+PathEncoder,919040,919040,0.91904
+RNAEncoder,1221632,1221632,1.221632
+ProtEncoder,709632,709632,0.709632
+ClinEncoder,34432,34432,0.034432
+PromptGenerator,2101248,2101248,2.101248
+Fusion,529664,529664,0.529664
+SurvivalHead,33412,33412,0.033412
+ClassificationHead,49734,49734,0.049734
+Total,5598794,5598794,5.598794
+

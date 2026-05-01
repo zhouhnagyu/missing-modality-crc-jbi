@@ -1,0 +1,4 @@
+﻿comparison,n_folds,mean_delta_c_index,std_delta_c_index,paired_t_p,wilcoxon_p
+Clinical Cox + model risk vs Clinical Cox,5,0.04345807142878557,0.0322192569253224,0.03931524596162033,0.0625
+Model risk vs Clinical Cox,5,0.03724885027510496,0.0741909902138722,0.3244120654574002,0.3125
+
